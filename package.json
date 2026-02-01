@@ -62,10 +62,10 @@
   "dependencies": {
     "@graphprotocol/graph-cli": "^0.51.2",
     "@graphprotocol/graph-ts": "^0.31.0",
-    "@typescript-eslint/eslint-plugin": "^2.0.0",
-    "@typescript-eslint/parser": "^2.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.54.0",
+    "@typescript-eslint/parser": "^8.54.0",
     "env-cmd": "^10.1.0",
-    "eslint": "^6.2.2",
+    "eslint": "^9.39.2",
     "eslint-config-prettier": "^6.1.0",
     "lint-staged": "^9.2.5",
     "mustache": "^3.1.0",
